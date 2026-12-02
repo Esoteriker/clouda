@@ -177,3 +177,7 @@ Deliberate, small, and listed so nothing is a surprise:
 - Login, `change-password` and the 6-digit reset code (valid for 3 minutes) have no rate limit; login / forgot-password tell whether an email is registered.
 - Access and refresh tokens are not distinguishable (an access token works as a refresh token) and there is no server-side revocation.
 - A finished `bw-opt` / `p2` job replaces the project's whole design with the tool output, which drops `libraries`.
+
+## License
+
+Apache License 2.0, the same as the Spring version. See [LICENSE](LICENSE).
