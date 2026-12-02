@@ -1,0 +1,11 @@
+{% extends "_base.html" %}
+{% set accent = "#4A90E2" %}
+{% block heading %}Verify Your Email{% endblock %}
+{% block content %}
+        <p>Hello,</p>
+        <p>Thank you for signing up. Please click the button below to verify your email address:</p>
+        <a class="btn" href="{{ actionUrl }}">Verify Email</a>
+        <p>If the button doesn’t work, copy and paste this link into your browser</p>
+        <p style="word-break:break-all;"><a href="{{ actionUrl }}">{{ actionUrl }}</a></p>
+{% endblock %}
+{% block footer %}This email was sent automatically. Please do not reply.{% endblock %}

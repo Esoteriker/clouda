@@ -1,0 +1,11 @@
+{% extends "_base.html" %}
+{% set accent = "#7B7BE1" %}
+{% block content %}
+        <p>Hello,</p>
+        <p>{{ resultMessage or 'Your job has started successfully.' }}</p>
+        <p style="text-align:center">
+            <a href="{{ actionUrl }}" class="btn">View logs</a>
+        </p>
+        <p>If the button doesn’t work, copy and paste this link into your browser</p>
+        <p style="word-break:break-all;"><a href="{{ actionUrl }}">{{ actionUrl }}</a></p>
+{% endblock %}
